@@ -1,0 +1,9 @@
+declare
+x number;
+count number;
+begin
+x :=&no;
+count :=(x*x+x)/2;
+dbms_output.put_line('The sum of 1 to 100 ='||count);
+end;
+/

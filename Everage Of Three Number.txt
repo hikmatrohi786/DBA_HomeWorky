@@ -1,0 +1,13 @@
+declare
+a number;
+b number;
+c number;
+s number;
+begin
+a :=&no_1;
+b :=&no_2;
+c :=&no_3;
+s :=(a+b+c)/3;
+dbms_output.put_line('The everage of three numbers equal to :'||s);
+end;
+/

@@ -1,0 +1,15 @@
+declare   
+unit number; 
+bill number;
+begin   
+unit :=&Enter_value_for_unit;
+ if unit<= 100 then  
+  bill:= unit * 3; 
+  elsif unit <= 200 then 
+  bill := (100 * 3) + ((unit - 100) * 5);  
+  else      
+  bill:= (100 * 3) + (100 * 5) + ((unit - 200) * 7);    
+end if;    
+dbms_output.put_line('Total amount of electicity : = '||bill);
+end;
+/

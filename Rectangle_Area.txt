@@ -1,0 +1,11 @@
+declare
+L number;
+W number;
+result number;
+begin
+L :=&no_1;
+W :=&no_2;
+result := (L*W);
+dbms_output.put_line('result_Of_Reactangle_Area :'||result);
+end;
+/

@@ -1,0 +1,24 @@
+declare
+x number;
+y number;
+op char(1);
+result number;
+begin
+x :=&no_1;
+y :=&no_2;
+op :='&Oprator';
+if op ='+' then
+result :=(x+y);
+dbms_output.put_line('The sum of no_1 and no_2 is :'||result);
+elsif op='-' then
+result :=(x-y);
+dbms_output.put_line('The subtraction of no_1 and no_2 is :'||result);
+elsif op ='*' then
+result :=(x*y);
+dbms_output.put_line('The multiplication of no_1 and no_2 is :'||result);
+elsif op ='/' then
+result :=(x/y);
+dbms_output.put_line('The division of no_1 and no_2 is :'||result);
+end if;
+end;
+/

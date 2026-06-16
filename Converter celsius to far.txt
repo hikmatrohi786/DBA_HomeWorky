@@ -1,0 +1,9 @@
+declare
+x number;
+f number;
+begin
+x :=&Enter_value_for_x;
+f :=(9/5*c)+32;
+dbms_output.put_line('Celsius convert to the farnehiet : '||f);
+end;
+/

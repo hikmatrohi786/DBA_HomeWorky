@@ -1,0 +1,11 @@
+declare
+x number;
+begin
+x :=&nom;
+if MoD(x ,2)=0 then
+dbms_output.put_line('This number is Even');
+else
+dbms_output.put_line('This number is Odd');
+end if;
+end;
+/

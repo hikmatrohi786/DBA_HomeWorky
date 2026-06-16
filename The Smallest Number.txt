@@ -1,0 +1,17 @@
+declare
+a number;
+b number;
+c number;
+begin
+a :=&no_1;
+b :=&no_2;
+c :=&no_3;
+if a<b and a<c then
+dbms_output.put_line('a is less than b and c');
+elsif b<a and b<c then
+dbms_output.put_line('b is less than a and c');
+else
+dbms_output.put_line('c is less than a and b');
+end if;
+end;
+/

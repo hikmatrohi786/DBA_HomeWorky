@@ -1,0 +1,11 @@
+declare
+z number;
+fa number:=1;
+begin
+z:=&no_tofindof_factorial_of_z;
+for i in 1..z loop
+fa :=fa*i;
+end loop;
+dbms_output.put_line('Factorial :'||fa);
+end;
+/

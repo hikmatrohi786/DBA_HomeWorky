@@ -1,0 +1,9 @@
+declare
+a number;
+area number;
+begin
+a :=&no_1;
+area :=(a*a);
+dbms_output.put_line('The square area is equal to :'||area);
+end;
+/
